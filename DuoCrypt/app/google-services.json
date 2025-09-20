@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "983701085894",
+    "project_id": "studio-7522688691-89bde",
+    "storage_bucket": "studio-7522688691-89bde.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:983701085894:android:6d194a0f7968f66ac581c7",
+        "android_client_info": {
+          "package_name": "com.duomessenger"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAZuPY2oij9IhovzREez28YhZC1n46wk7k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
